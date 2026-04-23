@@ -28,8 +28,8 @@ import JilaSingh from './assets/education_logo/jilaSingh_logo.jpeg';
 import Mealora from './assets/work_logo/Mealora.png';
 import QuickGPT from './assets/work_logo/QuickGPT.png';
 import WeatherApp from './assets/work_logo/WeatherApp.png';
-
-
+import TicTacToe from './assets/work_logo/Tic-Tac-Toe.png';
+import password from './assets/work_logo/password-generator.png';
 
 
 export const SkillsInfo = [
@@ -148,6 +148,25 @@ export const projects = [
     github: "https://github.com/vishalrathor001/Weather-App",
     webapp: "https://myweatherappbx.netlify.app/",
   },
-  
+  {
+    id: 3,
+    title: "Tic-Tac-Toe-Game",
+    description:
+      "A web-based Tic-Tac-Toe game built using HTML, CSS, and JavaScript that allows two players to play interactively in the browser. With a simple and clean interface, it provides smooth gameplay, real-time turn updates, and automatic win or draw detection, offering an engaging and responsive gaming experience.",
+    image: TicTacToe,
+    tags: ["HTML", "CSS", "JavaScript"],
+    github: "https://github.com/vishalrathor001/Tic-Tac-Toe-Game",
+    webapp: "https://tic-tac-toee-gam.netlify.app/",
+  },
+  {
+    id: 4,
+    title: "Password Generator",
+    description:
+      "A web-based password generator built using HTML, CSS, and JavaScript that allows users to create secure and customizable passwords instantly. With a modern and interactive interface, it lets users adjust password length, include uppercase and lowercase letters, numbers, and symbols, and provides real-time strength indication for enhanced security and usability.",
+    image: password,
+    tags: ["HTML", "CSS", "JavaScript"],
+    github: "https://github.com/vishalrathor001/Password-Generator-App",
+    webapp: "https://p-assword-generator.netlify.app/",
+  }
  
 ];  
