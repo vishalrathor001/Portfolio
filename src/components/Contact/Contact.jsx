@@ -8,9 +8,13 @@ const Contact = () => {
   const form = useRef();
   const [isSent, setIsSent] = useState(false);
 
+  console.log("Service:", import.meta.env.VITE_EMAILJS_SERVICE_ID);
+  console.log("Template:", import.meta.env.VITE_EMAILJS_TEMPLATE_ID);
+  console.log("Public:", import.meta.env.VITE_EMAILJS_PUBLIC_KEY);
+
   const sendEmail = (e) => {
     e.preventDefault();
-    
+
     emailjs
       .sendForm(
         import.meta.env.VITE_EMAILJS_SERVICE_ID,  // Replace with your EmailJS Service ID
@@ -99,7 +103,7 @@ const Contact = () => {
             required
             className="w-full p-3 rounded-md bg-[#131025] text-white border border-gray-600 focus:outline-none focus:border-purple-500"
           />
-          
+
           {/* Send Button */}
           <button
             type="submit"
