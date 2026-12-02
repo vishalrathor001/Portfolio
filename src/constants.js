@@ -30,6 +30,7 @@ import QuickGPT from './assets/work_logo/QuickGPT.png';
 import WeatherApp from './assets/work_logo/WeatherApp.png';
 import TicTacToe from './assets/work_logo/Tic-Tac-Toe.png';
 import password from './assets/work_logo/password-generator.png';
+import VideoAgent from './assets/work_logo/Video-Agent.png';
 
 
 export const SkillsInfo = [
@@ -128,28 +129,51 @@ export const projects = [
     github: "https://github.com/vishalrathor001/Mealora-Food-Delivery",
     webapp: "https://mealora-food-delivery.onrender.com/",
   },
+
   {
     id: 1,
+    title: "AI Video & Audio Analysis Agent",
+    description:
+      "An AI-powered video and audio analysis application that transforms recordings into meaningful, structured insights. It uses OpenAI Whisper for speech-to-text transcription, LLMs for generating summaries, action items, key decisions, and open questions, along with Retrieval-Augmented Generation (RAG) for context-aware question answering. Built with Python and Streamlit, it integrates LangChain, ChromaDB, and HuggingFace embeddings to provide an intelligent way to analyze and interact with audio and video recordings.",
+    image: VideoAgent,
+    tags: [
+      "Python",
+      "Streamlit",
+      "OpenAI Whisper",
+      "LLMs",
+      "LangChain",
+      "RAG",
+      "ChromaDB",
+      "HuggingFace",
+      "FFmpeg",
+      "PyDub"
+    ],
+    github: "https://github.com/vishalrathor001/video-agent",
+    webapp: "https://video-agent-pesvdsxen34jeyispbg6gi.streamlit.app/",
+  },
+
+  {
+    id: 2,
     title: "QuickGPT AI ChatBot",
     description:
       "A full-stack AI chatbot platform offering real-time conversational assistance with integrated image generation capabilities. It includes a secure payment gateway for purchasing credits and a community feed where users can share and explore generated images, delivering an interactive and engaging user experience.",
     image: QuickGPT,
-    tags: ["React JS", "Node.js", "MongoDB", "Express", "HTML", "CSS", "JavaScript","Stripe"],
+    tags: ["React JS", "Node.js", "MongoDB", "Express", "HTML", "CSS", "JavaScript", "Stripe"],
     github: "https://github.com/vishalrathor001/QuickGPT",
     webapp: "https://quick-gpt-lyart-eight.vercel.app/",
   },
   {
-    id: 2,
+    id: 3,
     title: "Weather App",
     description:
       "A web-based weather application built using HTML, CSS, and JavaScript that provides live weather updates and allows users to search for any city. With a clean interface and smooth functionality, it offers quick access to real-time temperature, weather conditions, and location-based insights.",
     image: WeatherApp,
-    tags: [ "API", "HTML", "CSS", "JavaScript"],
+    tags: ["API", "HTML", "CSS", "JavaScript"],
     github: "https://github.com/vishalrathor001/Weather-App",
     webapp: "https://myweatherappbx.netlify.app/",
   },
   {
-    id: 3,
+    id: 4,
     title: "Tic-Tac-Toe-Game",
     description:
       "A web-based Tic-Tac-Toe game built using HTML, CSS, and JavaScript that allows two players to play interactively in the browser. With a simple and clean interface, it provides smooth gameplay, real-time turn updates, and automatic win or draw detection, offering an engaging and responsive gaming experience.",
@@ -159,7 +183,7 @@ export const projects = [
     webapp: "https://tic-tac-toee-gam.netlify.app/",
   },
   {
-    id: 4,
+    id: 5,
     title: "Password Generator",
     description:
       "A web-based password generator built using HTML, CSS, and JavaScript that allows users to create secure and customizable passwords instantly. With a modern and interactive interface, it lets users adjust password length, include uppercase and lowercase letters, numbers, and symbols, and provides real-time strength indication for enhanced security and usability.",
@@ -168,5 +192,5 @@ export const projects = [
     github: "https://github.com/vishalrathor001/Password-Generator-App",
     webapp: "https://p-assword-generator.netlify.app/",
   }
- 
+
 ];  
