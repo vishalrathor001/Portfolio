@@ -77,43 +77,39 @@ PORTFOLIO SECTIONS
 
 PROJECT STRUCTURE
 -----------------
+```text
 vishal-portfolio/
-|
-|-- public/
-|
-|-- src/
-|   |
-|   |-- assets/
-|   |   |-- education_logo/
-|   |   |-- tech_logo/
-|   |   |-- work_logo/
-|   |   `-- profile2.png
-|   |
-|   |-- components/
-|   |   |-- About/
-|   |   |-- Contact/
-|   |   |-- Education/
-|   |   |-- Footer/
-|   |   |-- Navbar/
-|   |   |-- Skills/
-|   |   |-- Work/
-|   |   `-- BlurBlob.jsx
-|   |
-|   |-- App.css
-|   |-- App.jsx
-|   |-- constants.js
-|   |-- index.css
-|   `-- main.jsx
-|
-|-- .gitignore
-|-- eslint.config.js
-|-- index.html
-|-- package.json
-|-- package-lock.json
-|-- postcss.config.js
-|-- tailwind.config.js
-|-- vite.config.js
-`-- README.txt
+├── public/
+├── src/
+│   ├── assets/
+│   │   ├── education_logo/
+│   │   ├── tech_logo/
+│   │   ├── work_logo/
+│   │   └── profile2.png
+│   ├── components/
+│   │   ├── About/
+│   │   ├── Contact/
+│   │   ├── Education/
+│   │   ├── Footer/
+│   │   ├── Navbar/
+│   │   ├── Skills/
+│   │   ├── Work/
+│   │   └── BlurBlob.jsx
+│   ├── App.css
+│   ├── App.jsx
+│   ├── constants.js
+│   ├── index.css
+│   └── main.jsx
+├── .gitignore
+├── eslint.config.js
+├── index.html
+├── package.json
+├── package-lock.json
+├── postcss.config.js
+├── tailwind.config.js
+├── vite.config.js
+└── README.txt
+```
 
 GETTING STARTED
 ---------------
