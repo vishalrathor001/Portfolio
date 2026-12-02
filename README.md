@@ -1,269 +1,268 @@
 # Vishal Kumar | Full Stack Developer Portfolio
 
-<p align="center">
-  <img src="src/assets/profile2.png" width="130" alt="Vishal Kumar"/>
-</p>
+A personal developer portfolio built with React.js, Vite, and Tailwind CSS. It presents my introduction, technical skills, selected projects, education, and contact information in a responsive, interactive website.
 
-<h2 align="center">Personal Developer Portfolio</h2>
+## Live Portfolio
 
-<p align="center">
-  A modern, responsive and interactive developer portfolio built using
-  React.js, Vite and Tailwind CSS to showcase my technical skills,
-  projects and development journey.
-</p>
+Live Website: https://portfolio-beryl-two-94.vercel.app/
 
-<p align="center">
-  <a href="https://portfolio-beryl-two-94.vercel.app/">
-    <img src="https://img.shields.io/badge/Live%20Portfolio-Visit%20Website-8245EC?style=for-the-badge&logo=vercel" alt="Live Portfolio"/>
-  </a>
-  <a href="https://github.com/vishalrathor001">
-    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/vishal-rathour01/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-  </a>
-</p>
+GitHub Profile: https://github.com/vishalrathor001
 
----
+LinkedIn: https://www.linkedin.com/in/vishal-rathour01/
 
-## 📌 Table of Contents
+## UI Preview
 
-- [About the Project](#-about-the-project)
-- [Live Demo](#-live-demo)
-- [UI Preview](#-ui-preview)
-- [Features](#-features)
-- [Technology Stack](#-technology-stack)
-- [Project Structure](#-project-structure)
-- [Getting Started](#-getting-started)
-- [Installation](#-installation)
-- [Environment Variables](#-environment-variables)
-- [Available Scripts](#-available-scripts)
-- [Portfolio Sections](#-portfolio-sections)
-- [Projects Showcase](#-projects-showcase)
-- [Customization](#-customization)
-- [Deployment](#-deployment)
-- [Connect With Me](#-connect-with-me)
+Portfolio homepage:
+https://github.com/user-attachments/assets/60f70763-b108-4bd1-aae6-7a88392ecaf1
 
----
+The project also includes local images and thumbnails under `src/assets/`.
 
-## 🚀 About the Project
+## About the Project
 
-This is my personal developer portfolio website, designed to showcase my technical expertise, educational background, and development projects.
+This portfolio provides a central place to explore my development background and projects. It is built as a single-page React application with reusable components and centralized content data.
 
-The portfolio provides a centralized platform where recruiters, developers, and visitors can explore my work, understand my technical skills, and connect with me.
+The website is designed to:
+- Introduce me and provide access to my resume.
+- Present technical skills by category.
+- Showcase projects with descriptions, technology tags, source-code links, and live demos.
+- Display academic information in a timeline.
+- Allow visitors to contact me through an EmailJS-powered form.
 
-Built using React.js and Vite, the application follows a component-based architecture with Tailwind CSS for styling and responsive layouts.
+## Features
 
-The primary objective is to create a professional online presence while presenting my development journey through an interactive and visually engaging interface.
+- Responsive single-page portfolio layout.
+- Navigation with smooth scrolling and a mobile menu.
+- Animated developer designation using React Typing Effect.
+- Interactive profile image tilt effect.
+- Skills displayed in categorized cards with technology logos.
+- Project cards with descriptions and technology tags.
+- Project detail modal with GitHub and live application links.
+- Education timeline with institution logos, dates, grades, and descriptions.
+- Contact form integrated with EmailJS.
+- Success and error toast notifications.
+- Resume link in the introduction section.
+- Gradient styling, blur effects, and hover transitions.
+- Reusable React components and centralized portfolio data.
 
-### Project Objectives
+## Technology Stack
 
-- Build a professional developer identity.
-- Showcase frontend and backend development skills.
-- Highlight real-world development projects.
-- Provide access to project repositories and live applications.
-- Make professional communication easier.
-- Deliver a responsive and user-friendly experience.
+### Core
 
----
-
-## 🌐 Live Demo
-
-**Live Portfolio:** https://portfolio-beryl-two-94.vercel.app/
-
-**GitHub Profile:** https://github.com/vishalrathor001
-
-**LinkedIn:** https://www.linkedin.com/in/vishal-rathour01/
-
----
-
-## 🖥️ UI Preview
-
-<p align="center">
-  <img width="1347" height="640" alt="Portfolio Homepage" src="https://github.com/user-attachments/assets/60f70763-b108-4bd1-aae6-7a88392ecaf1"/>
-</p>
-
----
-
-## ✨ Features
-
-- **Modern Landing Page:** Professional introduction and animated developer designation.
-- **Responsive Navigation:** Smooth scrolling and mobile-friendly navigation menu.
-- **Typing Animation:** Dynamic typing effect using React Typing Effect.
-- **Interactive Profile:** Tilt animation using React Parallax Tilt.
-- **Skills Showcase:** Categorized technical skills with technology logos.
-- **Projects Showcase:** Interactive project cards with descriptions and technology tags.
-- **Project Details Modal:** Detailed project information with repository and live links.
-- **Education Timeline:** Academic qualifications displayed in a timeline layout.
-- **Contact Form:** Email integration using EmailJS.
-- **Toast Notifications:** Success and error notifications using React Toastify.
-- **Visual Effects:** Gradient backgrounds, blur effects, and hover animations.
-- **Resume Access:** Option to access the resume from the introduction section.
-- **Reusable Components:** Organized and maintainable React architecture.
-
----
-
-## 🛠️ Technology Stack
-
-### Frontend Technologies
-
-| Technology | Purpose |
+| Technology | Usage |
 |---|---|
-| React.js 18 | Component-based UI development |
-| JavaScript | Application logic |
-| HTML5 | Website structure |
-| CSS3 | Styling and layouts |
+| React 18 | Component-based user interface |
+| JavaScript | Application logic and data |
+| HTML5 | Page structure |
+| CSS3 | Styling |
 | Tailwind CSS 3 | Utility-first styling |
-| Vite 6 | Development server and build tool |
+| Vite 6 | Development server and production build |
 
-### Libraries & Packages
+### Libraries
 
-| Package | Purpose |
+| Package | Usage |
 |---|---|
-| @emailjs/browser | Contact form email integration |
-| react | UI development |
-| react-dom | React rendering |
-| react-icons | Icons |
-| react-parallax-tilt | Interactive tilt animations |
-| react-router-dom | Routing library |
-| react-toastify | Toast notifications |
-| react-typing-effect | Typing animation |
+| @emailjs/browser | Sends contact form messages through EmailJS |
+| react-icons | Icon components |
+| react-parallax-tilt | Tilt interaction for profile and skill cards |
+| react-toastify | Contact form notifications |
+| react-typing-effect | Animated role text |
+| react-router-dom | Included project dependency |
 
 ### Development Tools
 
+- Node.js and npm
 - Visual Studio Code
-- Git
-- GitHub
-- npm
+- Git and GitHub
 - Vercel
 
----
+## Portfolio Sections
 
-## 📁 Project Structure
+### 1. About
 
-The project follows a component-based architecture. Components, assets, and configuration files are organized into separate directories for better maintainability.
+File: `src/components/About/About.jsx`
+
+- Introduction and developer designation.
+- Profile image with a tilt interaction.
+- Short professional summary.
+- External resume link.
+
+### 2. Skills
+
+Files:
+- `src/components/Skills/Skills.jsx`
+- `src/constants.js`
+
+Skills are maintained in the `SkillsInfo` array and displayed in four groups:
+
+- Frontend: HTML, CSS, JavaScript, React JS, Redux, Tailwind CSS.
+- Backend: Node JS, Express JS, MySQL, MongoDB.
+- Languages: C, C++, JavaScript.
+- Tools: Git, GitHub, VS Code, Postman, Compass.
+
+### 3. Projects
+
+Files:
+- `src/components/Work/Work.jsx`
+- `src/constants.js`
+
+Project information is stored in the `projects` array. Each project includes an image, description, technology tags, GitHub URL, and live application URL. Selecting a project opens a modal with its details and links.
+
+### 4. Education
+
+Files:
+- `src/components/Education/Education.jsx`
+- `src/constants.js`
+
+Academic details are stored in the `education` array and displayed in a timeline with institution logos, degree, dates, grades, and descriptions.
+
+### 5. Contact
+
+File: `src/components/Contact/Contact.jsx`
+
+- Contact form with name, email, subject, and message fields.
+- EmailJS form submission.
+- Success and error notifications using React Toastify.
+
+### 6. Navigation and Footer
+
+Files:
+- `src/components/Navbar/Navbar.jsx`
+- `src/components/Footer/Footer.jsx`
+
+The navigation provides links to the main portfolio sections, social profile links, and a responsive mobile menu. The footer provides section navigation and a LinkedIn link.
+
+## Projects Showcase
+
+The following projects are currently configured in the portfolio.
+
+### 1. Mealora Food Delivery Website
+
+A full-stack food delivery application built with the MERN stack. It includes dedicated dashboards for users, restaurant owners, and delivery partners, along with real-time order tracking, payment integration, authentication, and cart management.
+
+Technologies: React, Node.js, Express.js, MongoDB, Socket.io, JWT Auth, REST API, Razorpay, Tailwind CSS.
+
+GitHub: https://github.com/vishalrathor001/Mealora-Food-Delivery
+
+Live Demo: https://mealora-food-delivery.onrender.com/
+
+### 2. AI Video & Audio Analysis Agent
+
+An AI-powered application for analyzing video and audio recordings. It uses speech-to-text transcription and language-model workflows to produce structured insights such as summaries, action items, key decisions, and open questions. Retrieval-Augmented Generation (RAG) supports context-aware question answering over the processed content.
+
+Technologies: Python, Streamlit, OpenAI Whisper, LLMs, LangChain, RAG, ChromaDB, HuggingFace, FFmpeg, PyDub.
+
+GitHub: https://github.com/vishalrathor001/video-agent
+
+Live Demo: https://video-agent-pesvdsxen34jeyispbg6gi.streamlit.app/
+
+### 3. QuickGPT AI ChatBot
+
+A full-stack AI chatbot platform that provides conversational assistance and image generation. It also includes a credit-purchasing flow and a community feed for sharing and exploring generated images.
+
+Technologies: React JS, Node.js, Express, MongoDB, HTML, CSS, JavaScript, Stripe.
+
+GitHub: https://github.com/vishalrathor001/QuickGPT
+
+Live Demo: https://quick-gpt-lyart-eight.vercel.app/
+
+### 4. Weather App
+
+A browser-based weather application that lets users search for a city and view current weather information, including temperature and weather conditions.
+
+Technologies: HTML, CSS, JavaScript, API.
+
+GitHub: https://github.com/vishalrathor001/Weather-App
+
+Live Demo: https://myweatherappbx.netlify.app/
+
+### 5. Tic-Tac-Toe Game
+
+A two-player browser game with interactive turns and automatic win or draw detection.
+
+Technologies: HTML, CSS, JavaScript.
+
+GitHub: https://github.com/vishalrathor001/Tic-Tac-Toe-Game
+
+Live Demo: https://tic-tac-toee-gam.netlify.app/
+
+### 6. Password Generator
+
+A browser-based utility for creating customizable passwords. It supports password length selection, character-type options, and a password-strength indication.
+
+Technologies: HTML, CSS, JavaScript.
+
+GitHub: https://github.com/vishalrathor001/Password-Generator-App
+
+Live Demo: https://p-assword-generator.netlify.app/
+
+## Project Structure
+
+The structure below reflects the application source and configuration files. Generated build output, dependencies, and Git internals are omitted.
 
     vishal-portfolio/
-    │
-    ├── docs/
-    │   └── images/
-    │       └── portfolio-home.png
-    │
-    ├── public/
-    │   └── vite.svg
-    │
-    ├── src/
-    │   │
-    │   ├── assets/
-    │   │   ├── education_logo/
-    │   │   │   ├── Akgec_logo.png
-    │   │   │   └── jilaSingh_logo.jpeg
-    │   │   │
-    │   │   ├── tech_logo/
-    │   │   │   ├── angular.png
-    │   │   │   ├── bootstrap.png
-    │   │   │   ├── c.png
-    │   │   │   ├── cpp.png
-    │   │   │   ├── csharp.png
-    │   │   │   ├── css.png
-    │   │   │   ├── express.png
-    │   │   │   ├── figma.png
-    │   │   │   ├── firebase.png
-    │   │   │   ├── git.png
-    │   │   │   ├── github.png
-    │   │   │   ├── gsap.png
-    │   │   │   ├── html.png
-    │   │   │   ├── java.png
-    │   │   │   ├── javascript.png
-    │   │   │   ├── materialui.png
-    │   │   │   ├── mc.png
-    │   │   │   ├── mongodb.png
-    │   │   │   ├── mysql.png
-    │   │   │   ├── netlify.png
-    │   │   │   ├── nextjs.png
-    │   │   │   ├── nodejs.png
-    │   │   │   ├── postgre.png
-    │   │   │   ├── postman.png
-    │   │   │   ├── python.png
-    │   │   │   ├── reactjs.png
-    │   │   │   ├── redux.png
-    │   │   │   ├── sass.png
-    │   │   │   ├── springboot.png
-    │   │   │   ├── tailwindcss.png
-    │   │   │   ├── typescript.png
-    │   │   │   ├── vercel.png
-    │   │   │   └── vscode.png
-    │   │   │
-    │   │   ├── work_logo/
-    │   │   │   ├── Mealora.png
-    │   │   │   ├── password-generator.png
-    │   │   │   ├── QuickGPT.png
-    │   │   │   ├── Tic-Tac-Toe.png
-    │   │   │   └── WeatherApp.png
-    │   │   │
-    │   │   └── profile2.png
-    │   │
-    │   ├── components/
-    │   │   ├── About/
-    │   │   │   └── About.jsx
-    │   │   ├── Contact/
-    │   │   │   └── Contact.jsx
-    │   │   ├── Education/
-    │   │   │   └── Education.jsx
-    │   │   ├── Footer/
-    │   │   │   └── Footer.jsx
-    │   │   ├── Navbar/
-    │   │   │   └── Navbar.jsx
-    │   │   ├── Skills/
-    │   │   │   └── Skills.jsx
-    │   │   ├── Work/
-    │   │   │   └── Work.jsx
-    │   │   └── BlurBlob.jsx
-    │   │
-    │   ├── App.css
-    │   ├── App.jsx
-    │   ├── constants.js
-    │   ├── index.css
-    │   └── main.jsx
-    │
-    ├── .env
-    ├── .gitignore
-    ├── eslint.config.js
-    ├── index.html
-    ├── package.json
-    ├── package-lock.json
-    ├── postcss.config.js
-    ├── tailwind.config.js
-    ├── vite.config.js
-    └── README.md
+    |-- public/
+    |   `-- vite.svg
+    |-- src/
+    |   |-- assets/
+    |   |   |-- education_logo/ (Akgec_logo.png, jilaSingh_logo.jpeg)
+    |   |   |-- tech_logo/ (technology logo images)
+    |   |   |-- work_logo/
+    |   |   |   |-- Mealora.png
+    |   |   |   |-- password-generator.png
+    |   |   |   |-- QuickGPT.png
+    |   |   |   |-- Tic-Tac-Toe.png
+    |   |   |   |-- Video-Agent.png
+    |   |   |   `-- WeatherApp.png
+    |   |   `-- profile2.png
+    |   |-- components/
+    |   |   |-- About/About.jsx
+    |   |   |-- Contact/Contact.jsx
+    |   |   |-- Education/Education.jsx
+    |   |   |-- Footer/Footer.jsx
+    |   |   |-- Navbar/Navbar.jsx
+    |   |   |-- Skills/Skills.jsx
+    |   |   |-- Work/Work.jsx
+    |   |   `-- BlurBlob.jsx
+    |   |-- App.css
+    |   |-- App.jsx
+    |   |-- constants.js
+    |   |-- index.css
+    |   `-- main.jsx
+    |-- .gitignore
+    |-- eslint.config.js
+    |-- index.html
+    |-- package-lock.json
+    |-- package.json
+    |-- postcss.config.js
+    |-- tailwind.config.js
+    |-- vite.config.js
+    `-- README.txt
 
-### Important Directories
+## Important Files
 
-| Directory/File | Description |
+| File or Directory | Description |
 |---|---|
-| `src/assets/` | Images, technology logos, and project thumbnails |
-| `src/components/` | Reusable React components |
-| `src/constants.js` | Centralized skills, education, and project data |
-| `src/App.jsx` | Main application component |
-| `src/main.jsx` | Application entry point |
-| `src/index.css` | Global styling |
-| `src/App.css` | Application-specific styling |
-| `public/` | Static public assets |
-| `docs/` | Additional project documentation |
+| `src/App.jsx` | Combines the portfolio sections into the main page |
+| `src/constants.js` | Stores skills, education, and project data |
+| `src/components/` | Contains the page section components |
+| `src/assets/` | Contains profile, education, technology, and project images |
+| `src/index.css` | Global styles and Tailwind directives |
+| `src/App.css` | Application-specific styles |
+| `src/main.jsx` | React application entry point |
 | `package.json` | Dependencies and npm scripts |
 | `vite.config.js` | Vite configuration |
 | `tailwind.config.js` | Tailwind CSS configuration |
+| `eslint.config.js` | ESLint configuration |
 
----
+## Getting Started
 
-## ⚙️ Getting Started
+### Prerequisites
 
-To run this project locally, make sure you have the following installed:
+Install the following before running the project:
 
 - Node.js (LTS version recommended)
 - npm
-- Git
-- Visual Studio Code (recommended)
+- Git (if cloning the repository)
 
 Check the installed versions:
 
@@ -271,312 +270,130 @@ Check the installed versions:
     npm -v
     git --version
 
----
+### Installation
 
-## 📥 Installation
+1. Clone the repository:
 
-### Step 1: Clone the Repository
+       git clone https://github.com/vishalrathor001/vishal-portfolio.git
 
-    git clone https://github.com/vishalrathor001/vishal-portfolio.git
+2. Open the project directory:
 
-### Step 2: Navigate to the Project Directory
+       cd vishal-portfolio
 
-    cd vishal-portfolio
+3. Install dependencies:
 
-### Step 3: Install Dependencies
+       npm install
 
-    npm install
+4. Configure the EmailJS environment variables as described below.
 
-### Step 4: Configure Environment Variables
+5. Start the development server:
 
-Create a `.env` file in the root directory and add your EmailJS credentials.
+       npm run dev
 
-### Step 5: Start the Development Server
+6. Open the local URL shown by Vite. The default development URL is:
 
-    npm run dev
+       http://localhost:5173/
 
-Open the application in your browser:
+## Environment Variables
 
-    http://localhost:5173/
-
----
-
-## 🔐 Environment Variables
-
-The contact form uses EmailJS to send messages directly from the portfolio.
-
-Create a `.env` file in the project root with the following variables:
+The contact form uses EmailJS. Create a `.env` file in the project root and provide the credentials for your EmailJS service, template, and public key:
 
     VITE_EMAILJS_SERVICE_ID=your_service_id
     VITE_EMAILJS_TEMPLATE_ID=your_template_id
     VITE_EMAILJS_PUBLIC_KEY=your_public_key
 
-### EmailJS Configuration
+To configure EmailJS:
 
-1. Create an account on [EmailJS](https://www.emailjs.com/).
+1. Create or sign in to an account at https://www.emailjs.com/.
 2. Configure an email service.
-3. Create an email template.
-4. Get your Service ID.
-5. Get your Template ID.
-6. Get your Public Key.
-7. Add these credentials to your `.env` file.
+3. Create an email template that matches the form fields.
+4. Copy the Service ID, Template ID, and Public Key.
+5. Add the values to the root `.env` file.
+6. Add the same variables to the hosting provider's environment settings when deploying.
 
-**Important:**
-
-- Never upload your actual `.env` file to GitHub.
-- The `.env` file should be included in `.gitignore`.
-- Add the same environment variables to your deployment platform.
+Important:
+- Do not commit real credentials or private environment values.
+- The `.env` file is listed in `.gitignore`.
 - Restart the development server after changing environment variables.
+- The contact form will not send successfully until valid EmailJS credentials and a matching template are configured.
 
----
+## Available Scripts
 
-## 📜 Available Scripts
+Run these commands from the project root:
 
 | Command | Description |
 |---|---|
 | `npm run dev` | Starts the Vite development server |
-| `npm run build` | Generates the production build |
-| `npm run preview` | Previews the production build |
-| `npm run lint` | Checks code quality using ESLint |
+| `npm run build` | Creates the production build in `dist/` |
+| `npm run preview` | Serves the production build locally |
+| `npm run lint` | Runs ESLint checks |
 
-### Production Build
-
-Generate an optimized production build:
+To create and preview a production build:
 
     npm run build
-
-The production-ready files will be generated inside the `dist/` directory.
-
-To preview the production build locally:
-
     npm run preview
 
----
+## Updating Portfolio Content
 
-## 🧩 Portfolio Sections
+Most portfolio content is maintained in `src/constants.js`.
 
-### 1. About Section
+- Update the `SkillsInfo` array to change skill categories or displayed skills.
+- Update the `education` array to change academic entries.
+- Update the `projects` array to add, remove, or edit project cards.
+- Keep project image imports at the top of `constants.js` in sync with image files in `src/assets/work_logo/`.
 
-**File:** `src/components/About/About.jsx`
+Other common updates:
 
-- Personal introduction.
-- Animated developer designation.
-- Profile image.
-- Interactive tilt effect.
-- Resume access.
-
-### 2. Skills Section
-
-**File:** `src/components/Skills/Skills.jsx`
-
-Technical skills are organized into four categories:
-
-- **Frontend:** HTML, CSS, JavaScript, React JS, Redux, Tailwind CSS.
-- **Backend:** Node JS, Express JS, MySQL, MongoDB.
-- **Languages:** C, C++, JavaScript.
-- **Tools:** Git, GitHub, VS Code, Postman, Compass.
-
-### 3. Projects Section
-
-**File:** `src/components/Work/Work.jsx`
-
-- Displays projects using reusable project cards.
-- Shows project descriptions and technology tags.
-- Opens detailed project information.
-- Provides GitHub and live application links.
-
-### 4. Education Section
-
-**File:** `src/components/Education/Education.jsx`
-
-- Displays academic qualifications.
-- Shows institution logos.
-- Presents academic duration and grades.
-- Uses a timeline-based layout.
-
-### 5. Contact Section
-
-**File:** `src/components/Contact/Contact.jsx`
-
-- Interactive contact form.
-- EmailJS integration.
-- Form validation.
-- Success and error notifications.
-
-### 6. Navigation & Footer
-
-**Files:**
-- `src/components/Navbar/Navbar.jsx`
-- `src/components/Footer/Footer.jsx`
-
-Provides website navigation, social links, and footer information.
-
----
-
-## 💻 Projects Showcase
-
-The portfolio currently showcases five development projects.
-
-### 1. Mealora – Food Delivery Website
-
-A full-stack food delivery application built using the MERN stack.
-
-**Features:**
-- Dedicated dashboards for users, restaurant owners, and delivery partners.
-- Real-time order tracking.
-- Secure payment gateway integration.
-- User authentication.
-- Dynamic cart management.
-- Responsive interface.
-
-**Technology Stack:** React, Node.js, Express.js, MongoDB, Socket.io, JWT Auth, REST API, Razorpay, Tailwind CSS.
-
-- [GitHub Repository](https://github.com/vishalrathor001/Mealora-Food-Delivery)
-- [Live Demo](https://mealora-food-delivery.onrender.com/)
-
-### 2. QuickGPT – AI Chatbot
-
-A full-stack AI chatbot platform offering conversational assistance with integrated image generation capabilities.
-
-**Features:**
-- AI-powered conversations.
-- Image generation.
-- Credit purchasing through payment integration.
-- Community feed for sharing and exploring generated images.
-
-**Technology Stack:** React, Node.js, Express.js, MongoDB, Stripe, JavaScript.
-
-- [GitHub Repository](https://github.com/vishalrathor001/QuickGPT)
-- [Live Demo](https://quick-gpt-lyart-eight.vercel.app/)
-
-### 3. Weather App
-
-A web-based weather application providing live weather updates and allowing users to search for different cities.
-
-**Features:**
-- City-based weather search.
-- Real-time temperature information.
-- Weather condition updates.
-- Clean user interface.
-
-**Technology Stack:** HTML, CSS, JavaScript, Weather API.
-
-- [GitHub Repository](https://github.com/vishalrathor001/Weather-App)
-- [Live Demo](https://myweatherappbx.netlify.app/)
-
-### 4. Tic-Tac-Toe Game
-
-An interactive two-player browser-based game.
-
-**Features:**
-- Two-player gameplay.
-- Real-time turn updates.
-- Automatic win detection.
-- Draw detection.
-
-**Technology Stack:** HTML, CSS, JavaScript.
-
-- [GitHub Repository](https://github.com/vishalrathor001/Tic-Tac-Toe-Game)
-- [Live Demo](https://tic-tac-toee-gam.netlify.app/)
-
-### 5. Password Generator
-
-A web-based password generator that allows users to create customizable passwords.
-
-**Features:**
-- Custom password length.
-- Uppercase and lowercase characters.
-- Number inclusion.
-- Special character inclusion.
-- Password strength indication.
-
-**Technology Stack:** HTML, CSS, JavaScript.
-
-- [GitHub Repository](https://github.com/vishalrathor001/Password-Generator-App)
-- [Live Demo](https://p-assword-generator.netlify.app/)
-
----
-
-## 🎨 Customization
-
-The portfolio uses reusable React components and centralized data management.
-
-You can customize the website by modifying the following files:
-
-| Requirement | File |
+| Change | File |
 |---|---|
-| Personal introduction | `src/components/About/About.jsx` |
-| Skills information | `src/constants.js` |
-| Project information | `src/constants.js` |
-| Education details | `src/constants.js` |
+| Name, introduction, role, resume URL | `src/components/About/About.jsx` |
 | Profile image | `src/assets/profile2.png` |
-| Global styling | `src/index.css` |
-| Application styling | `src/App.css` |
-| Tailwind configuration | `tailwind.config.js` |
-| Contact credentials | `.env` |
+| Skills and project data | `src/constants.js` |
+| Education information | `src/constants.js` |
+| Navigation items and social links | `src/components/Navbar/Navbar.jsx` |
+| Footer links and copyright text | `src/components/Footer/Footer.jsx` |
+| Contact form behavior | `src/components/Contact/Contact.jsx` |
+| Global appearance | `src/index.css` and `src/App.css` |
+| Tailwind theme | `tailwind.config.js` |
 
-The `constants.js` file contains the `SkillsInfo`, `education`, and `projects` arrays, making it easier to update portfolio content without modifying the main component structure.
+When adding a project, provide its title, description, image, technology tags, GitHub URL, and live URL in the format expected by the `Work` component.
 
----
+## Deployment
 
-## 🚀 Deployment
+The live portfolio is hosted on Vercel.
 
-The portfolio is deployed using [Vercel](https://vercel.com/).
+Typical deployment steps:
 
-### Deployment Steps
+1. Push the latest code to GitHub.
+2. Sign in to https://vercel.com/.
+3. Import the portfolio repository.
+4. Select Vite as the framework preset if it is not detected automatically.
+5. Use the following build settings:
 
-1. Push the latest project code to GitHub.
-2. Log in to Vercel.
-3. Import the GitHub repository.
-4. Select Vite as the framework preset.
-5. Configure the build settings.
-6. Add the required EmailJS environment variables.
-7. Click Deploy.
+   - Install Command: `npm install`
+   - Build Command: `npm run build`
+   - Output Directory: `dist`
 
-### Build Configuration
+6. Add the three EmailJS environment variables in the Vercel project settings.
+7. Deploy the application.
 
-| Setting | Value |
-|---|---|
-| Framework Preset | Vite |
-| Build Command | `npm run build` |
-| Output Directory | `dist` |
-| Install Command | `npm install` |
+After deployment, verify the live site and test the contact form.
 
-After successful deployment, Vercel will provide a live URL for your portfolio.
+## Connect With Me
 
----
+GitHub: https://github.com/vishalrathor001
 
-## 📬 Connect With Me
+LinkedIn: https://www.linkedin.com/in/vishal-rathour01/
 
-I'm always interested in connecting with developers, exploring new technologies, learning new things, and discussing exciting opportunities.
+Portfolio: https://portfolio-beryl-two-94.vercel.app/
 
-<p align="center">
-  <a href="https://github.com/vishalrathor001">
-    <img src="https://img.shields.io/badge/GitHub-vishalrathor001-black?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/vishal-rathour01/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-  </a>
-</p>
+## Acknowledgements
+
+- React: https://react.dev/
+- Vite: https://vite.dev/
+- Tailwind CSS: https://tailwindcss.com/
+- EmailJS: https://www.emailjs.com/
 
 ---
 
-## 🙏 Acknowledgements
-
-- [React.js](https://react.dev/)
-- [Vite](https://vite.dev/)
-- [Tailwind CSS](https://tailwindcss.com/)
-- [React Icons](https://react-icons.github.io/react-icons/)
-- [EmailJS](https://www.emailjs.com/)
-- [React Toastify](https://fkhadra.github.io/react-toastify/)
-- [Vercel](https://vercel.com/)
-
----
-
-<p align="center">
-  <b>Designed & Developed by Vishal Kumar</b>
-  <br/>
-  Building experiences, one project at a time.
-  <br/><br/>
-  ⭐ If you like this project, consider giving the repository a star!
-</p>
+Designed and developed by Vishal Kumar.
